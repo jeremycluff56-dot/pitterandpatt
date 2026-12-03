@@ -48,8 +48,14 @@
 
   <section class="block" style="text-align:center">
     <h2>Step 2 — Download your letter card</h2>
-    <p class="sub">Print one card per guest. It prints on regular US Letter paper.</p>
-    <a class="btn sage" href="free/what-i-hope-for-your-marriage-freebie.pdf" download>Download What I Hope for Your Marriage (PDF)</a>
+    <div id="dl-gate">
+      <p class="sub">Your download unlocks right here once you've joined the list in Step 1 — we don't email the file, so this button is how you get it. Already joined? Tap below.</p>
+      <button class="btn sage" type="button" onclick="document.getElementById('dl-gate').style.display='none';document.getElementById('dl-open').style.display='block'">I've joined the list — show my free download</button>
+    </div>
+    <div id="dl-open" style="display:none">
+      <p class="sub">Print one card per guest. It prints on regular US Letter paper.</p>
+      <a class="btn sage" href="free/what-i-hope-for-your-marriage-freebie.pdf" download>Download What I Hope for Your Marriage (PDF)</a>
+    </div>
   </section>
 
   <div class="freebie">
