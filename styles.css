@@ -91,7 +91,7 @@ article.post ul{padding-left:22px}
 
 /* footer */
 footer.site{border-top:3px solid var(--sage-l);margin-top:40px;padding:28px 0 36px;text-align:center;color:var(--soft)}
-footer.site .flogo{height:88px;margin:0 auto 10px}
+footer.site .flogo{height:120px;margin:0 auto 10px}
 footer.site nav{display:flex;gap:20px;justify-content:center;margin:10px 0;flex-wrap:wrap}
 footer.site nav a{color:var(--sage-d);text-decoration:none;font-weight:700}
 
@@ -100,5 +100,5 @@ footer.site nav a{color:var(--sage-d);text-decoration:none;font-weight:700}
   .nav .brand img{height:76px}
   .nav .brand span{font-size:20px}
   .nav nav{margin-left:0;gap:14px}
-  footer.site .flogo{height:72px}
+  footer.site .flogo{height:96px}
 }
